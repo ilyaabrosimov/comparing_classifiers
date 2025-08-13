@@ -99,8 +99,3 @@ We want to increase term‑deposit sign‑ups from outbound calls. The goal is t
 - Keep **data leakage** out (exclude `duration`).  
 - Log **best params** + **metrics** for each model and keep the **threshold** configurable.
 
----
-
-## 📜 License
-
-MIT (or choose a license aligned with your organization).
